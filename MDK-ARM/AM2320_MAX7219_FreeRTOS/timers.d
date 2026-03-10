@@ -1,0 +1,15 @@
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+am2320_max7219_freertos\timers.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+am2320_max7219_freertos\timers.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+am2320_max7219_freertos\timers.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+am2320_max7219_freertos\timers.o: ../Core/Inc/FreeRTOSConfig.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+am2320_max7219_freertos\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
